@@ -13,27 +13,32 @@
 
 ---
 
-## 👨‍💻 About Me
+## 💼 About Me
 
-I help international business owners and startup founders automate workflows and reduce operational costs. By bridging the gap between advanced AI capabilities and scalable web applications, I build systems that don't just exist—they perform work.
+I am an **AI Automation Engineer** specializing in bridging the gap between advanced Large Language Models (LLMs) and real-world business operations. I build practical **agentic AI** systems and orchestrate complex **workflow automation** to reduce operational costs for scaling businesses.
 
-- 🤖 **Focus:** AI Systems, Workflow Automation, Custom CMS Platforms
-- 💻 **Currently Building:** Automated client onboarding pipelines and AI Voice Agents.
-- 🤝 **Open for:** Freelance projects, automation consulting, and full-stack engineering roles.
+My expertise lies in architecting **AI Agents** that utilize **tool calling**, **API integration**, and **webhooks** to interact with external databases and CRMs. From intelligent **AI Voice Agents** to autonomous **client onboarding pipelines**, I design systems that don't just exist—they perform actual work.
 
-## 🛠️ Tech Stack
+- 🤖 **Focus:** AI Workflows, Agent Orchestration, Business Automation, LLM Applications
+- 💻 **Currently Building:** Automated lead management systems and Conversational AI support agents.
+- 🤝 **Open for:** Process automation consulting and AI Engineering roles.
 
-**AI & Automation:**
-`n8n` • `OpenAI` • `Make.com` • `Python`
+## 🛠️ Tech Stack & Capabilities
+
+**AI & Workflow Automation:**
+`n8n` • `Python` • `Agentic AI` • `OpenAI` • `Tool Calling` • `CRM Automation`
 
 **Backend Engineering:**
-`Django` • `Node.js` • `PostgreSQL` • `REST APIs` • `Docker`
+`Django` • `Node.js` • `REST APIs` • `Webhooks` • `PostgreSQL` • `Docker`
 
 **Frontend Engineering:**
-`Next.js (App Router)` • `React` • `Tailwind CSS` • `TypeScript`
+`Next.js (App Router)` • `React` • `TypeScript` • `JavaScript` • `Tailwind CSS`
 
 ## 🏆 Featured Work
 
+- [**ai-client-onboarding-automation**](https://github.com/Muhammad-azeem11/ai-client-onboarding-automation): An autonomous client onboarding workflow that captures lead information, triggers webhook events, and orchestrates downstream tasks via n8n.
+- [**intelligent-email-automation**](https://github.com/Muhammad-azeem11/intelligent-email-automation): Agentic system integrating the Gmail API and LLMs to autonomously read, categorize (by business intent), and draft emails.
+- [**ai-customer-support-agent**](https://github.com/Muhammad-azeem11/ai-customer-support-agent): AI agent for automated conversations that uses tool calling and conversational memory to execute customer support workflows.
 - [**muhammadazeem-portfolio**](https://github.com/Muhammad-azeem11/muhammadazeem-portfolio): My custom-built Next.js portfolio featuring an integrated CMS, protected admin routes (Auth.js), and Prisma/PostgreSQL architecture.
 
 ---
