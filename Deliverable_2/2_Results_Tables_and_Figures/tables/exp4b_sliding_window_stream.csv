@@ -1,0 +1,169 @@
+model,window_id,window_label,day,n_rows,n_attacks,strategy,binary_f1,attack_recall,benign_fpr,active_macro_f1,retrain_sec,infer_sec
+DT,3,Tue-W3,Tuesday,111411,1010,Static Historical,0.99409,1.0,0.00011,0.99825,2.12,0.015
+DT,3,Tue-W3,Tuesday,111411,1010,"Sliding-Window (W=3, Unweighted)",0.9642,1.0,0.00068,0.99934,1.97,0.018
+DT,3,Tue-W3,Tuesday,111411,1010,"Sliding-Window (W=3, Cost-Sensitive)",0.96558,1.0,0.00065,0.99811,2.98,0.018
+DT,4,Tue-W4,Tuesday,111411,1914,Static Historical,0.99248,1.0,0.00026,0.99746,2.12,0.017
+DT,4,Tue-W4,Tuesday,111411,1914,"Sliding-Window (W=3, Unweighted)",0.99687,0.99896,9e-05,0.99971,1.56,0.017
+DT,4,Tue-W4,Tuesday,111411,1914,"Sliding-Window (W=3, Cost-Sensitive)",0.99661,0.99896,0.0001,0.9988,2.74,0.017
+DT,5,Wed-W1,Wednesday,172852,104353,Static Historical,0.0,0.0,0.0,0.14191,2.12,0.023
+DT,5,Wed-W1,Wednesday,172852,104353,"Sliding-Window (W=3, Unweighted)",0.0,0.0,0.00012,0.1419,0.8,0.026
+DT,5,Wed-W1,Wednesday,172852,104353,"Sliding-Window (W=3, Cost-Sensitive)",0.0,0.0,0.00019,0.14189,2.09,0.026
+DT,6,Wed-W2,Wednesday,172852,138184,Static Historical,0.0,0.0,0.0,0.11137,2.12,0.029
+DT,6,Wed-W2,Wednesday,172852,138184,"Sliding-Window (W=3, Unweighted)",0.99381,0.98807,0.00147,0.65551,4.52,0.028
+DT,6,Wed-W2,Wednesday,172852,138184,"Sliding-Window (W=3, Cost-Sensitive)",0.99651,0.99347,0.0017,0.66023,5.76,0.028
+DT,7,Wed-W3,Wednesday,172851,252,Static Historical,0.0,0.0,0.0,0.49964,2.12,0.025
+DT,7,Wed-W3,Wednesday,172851,252,"Sliding-Window (W=3, Unweighted)",0.66578,0.99206,0.00144,0.96031,4.75,0.038
+DT,7,Wed-W3,Wednesday,172851,252,"Sliding-Window (W=3, Cost-Sensitive)",0.72414,1.0,0.00111,0.99375,6.32,0.038
+DT,8,Wed-W4,Wednesday,172851,8934,Static Historical,0.0,0.0,0.00016,0.32446,2.12,0.033
+DT,8,Wed-W4,Wednesday,172851,8934,"Sliding-Window (W=3, Unweighted)",0.90558,0.8621,0.00228,0.60031,6.05,0.041
+DT,8,Wed-W4,Wednesday,172851,8934,"Sliding-Window (W=3, Cost-Sensitive)",0.84251,0.77871,0.00381,0.5954,5.99,0.041
+DT,9,Thu-W1,Thursday,114657,2180,Static Historical,0.0,0.0,2e-05,0.2476,2.12,0.014
+DT,9,Thu-W1,Thursday,114657,2180,"Sliding-Window (W=3, Unweighted)",0.023,0.01193,0.00049,0.24757,4.52,0.017
+DT,9,Thu-W1,Thursday,114657,2180,"Sliding-Window (W=3, Cost-Sensitive)",0.01783,0.00917,0.00039,0.24757,4.9,0.017
+DT,10,Thu-W2,Thursday,114657,0,Static Historical,0.0,0.0,0.00013,0.99993,2.12,0.016
+DT,10,Thu-W2,Thursday,114657,0,"Sliding-Window (W=3, Unweighted)",0.0,0.0,0.00061,0.99969,4.7,0.02
+DT,10,Thu-W2,Thursday,114657,0,"Sliding-Window (W=3, Cost-Sensitive)",0.0,0.0,0.00035,0.99983,5.33,0.02
+DT,11,Thu-W3,Thursday,114656,28,Static Historical,0.0,0.0,0.00212,0.49941,2.12,0.019
+DT,11,Thu-W3,Thursday,114656,28,"Sliding-Window (W=3, Unweighted)",0.0,0.0,0.0002,0.49989,2.93,0.017
+DT,11,Thu-W3,Thursday,114656,28,"Sliding-Window (W=3, Cost-Sensitive)",0.0,0.0,0.00012,0.49991,5.1,0.017
+DT,12,Thu-W4,Thursday,114656,8,Static Historical,0.0,0.0,0.00175,0.49954,2.12,0.012
+DT,12,Thu-W4,Thursday,114656,8,"Sliding-Window (W=3, Unweighted)",0.46667,0.875,0.00013,0.96663,3.94,0.015
+DT,12,Thu-W4,Thursday,114656,8,"Sliding-Window (W=3, Cost-Sensitive)",0.5,1.0,0.00014,0.99997,3.41,0.015
+DT,13,Fri-W1,Friday,175680,1697,Static Historical,0.0,0.0,8e-05,0.49755,2.12,0.018
+DT,13,Fri-W1,Friday,175680,1697,"Sliding-Window (W=3, Unweighted)",0.0,0.0,0.0,0.49757,1.95,0.026
+DT,13,Fri-W1,Friday,175680,1697,"Sliding-Window (W=3, Cost-Sensitive)",0.0,0.0,0.0,0.49757,2.72,0.026
+DT,14,Fri-W2,Friday,175680,71230,Static Historical,0.01932,0.00976,9e-05,0.24918,2.12,0.024
+DT,14,Fri-W2,Friday,175680,71230,"Sliding-Window (W=3, Unweighted)",0.12128,0.06504,0.00517,0.28373,1.51,0.031
+DT,14,Fri-W2,Friday,175680,71230,"Sliding-Window (W=3, Cost-Sensitive)",0.02917,0.01491,0.00492,0.34285,2.28,0.031
+DT,15,Fri-W3,Friday,175679,111698,Static Historical,0.02343,0.01185,0.00014,0.17895,2.12,0.029
+DT,15,Fri-W3,Friday,175679,111698,"Sliding-Window (W=3, Unweighted)",0.96129,0.92746,0.00375,0.61837,4.15,0.03
+DT,15,Fri-W3,Friday,175679,111698,"Sliding-Window (W=3, Cost-Sensitive)",0.9371,0.89216,0.02083,0.6131,4.04,0.03
+DT,16,Fri-W4,Friday,175679,104160,Static Historical,0.0,0.0,1e-05,0.28932,2.12,0.032
+DT,16,Fri-W4,Friday,175679,104160,"Sliding-Window (W=3, Unweighted)",0.99876,0.99809,0.00082,0.99862,4.08,0.031
+DT,16,Fri-W4,Friday,175679,104160,"Sliding-Window (W=3, Cost-Sensitive)",0.9988,0.99828,0.00098,0.99868,3.36,0.031
+RF,3,Tue-W3,Tuesday,111411,1010,Static Historical,1.0,1.0,0.0,1.0,14.24,0.543
+RF,3,Tue-W3,Tuesday,111411,1010,"Sliding-Window (W=3, Unweighted)",0.97443,1.0,0.00048,0.99988,11.78,0.473
+RF,3,Tue-W3,Tuesday,111411,1010,"Sliding-Window (W=3, Cost-Sensitive)",0.97303,1.0,0.00051,0.99987,14.79,0.473
+RF,4,Tue-W4,Tuesday,111411,1914,Static Historical,0.99316,0.98642,0.0,0.99652,14.24,0.504
+RF,4,Tue-W4,Tuesday,111411,1914,"Sliding-Window (W=3, Unweighted)",0.99686,0.99373,0.0,0.9984,10.97,0.422
+RF,4,Tue-W4,Tuesday,111411,1914,"Sliding-Window (W=3, Cost-Sensitive)",0.99157,0.98328,0.0,0.99571,14.17,0.422
+RF,5,Wed-W1,Wednesday,172852,104353,Static Historical,0.0,0.0,0.0,0.14191,14.24,0.718
+RF,5,Wed-W1,Wednesday,172852,104353,"Sliding-Window (W=3, Unweighted)",0.0,0.0,0.0,0.14191,9.82,0.889
+RF,5,Wed-W1,Wednesday,172852,104353,"Sliding-Window (W=3, Cost-Sensitive)",0.0,0.0,0.0,0.14191,14.63,0.889
+RF,6,Wed-W2,Wednesday,172852,138184,Static Historical,0.0,0.0,0.0,0.11137,14.24,0.606
+RF,6,Wed-W2,Wednesday,172852,138184,"Sliding-Window (W=3, Unweighted)",0.99266,0.98574,0.0013,0.65436,19.19,1.1
+RF,6,Wed-W2,Wednesday,172852,138184,"Sliding-Window (W=3, Cost-Sensitive)",0.9924,0.98523,0.00124,0.65401,21.48,1.1
+RF,7,Wed-W3,Wednesday,172851,252,Static Historical,0.0,0.0,0.0,0.49964,14.24,0.736
+RF,7,Wed-W3,Wednesday,172851,252,"Sliding-Window (W=3, Unweighted)",0.74556,1.0,0.001,0.99476,19.43,1.013
+RF,7,Wed-W3,Wednesday,172851,252,"Sliding-Window (W=3, Cost-Sensitive)",0.69613,1.0,0.00127,0.99272,21.95,1.013
+RF,8,Wed-W4,Wednesday,172851,8934,Static Historical,0.0,0.0,0.0,0.32449,14.24,0.852
+RF,8,Wed-W4,Wednesday,172851,8934,"Sliding-Window (W=3, Unweighted)",0.7923,0.66566,0.0008,0.59665,22.99,1.25
+RF,8,Wed-W4,Wednesday,172851,8934,"Sliding-Window (W=3, Cost-Sensitive)",0.79506,0.67002,0.00084,0.59663,25.25,1.25
+RF,9,Thu-W1,Thursday,114657,2180,Static Historical,0.0,0.0,0.0,0.2476,14.24,0.48
+RF,9,Thu-W1,Thursday,114657,2180,"Sliding-Window (W=3, Unweighted)",0.00981,0.00505,0.00045,0.24756,19.09,0.483
+RF,9,Thu-W1,Thursday,114657,2180,"Sliding-Window (W=3, Cost-Sensitive)",0.00449,0.00229,0.00039,0.24756,22.52,0.483
+RF,10,Thu-W2,Thursday,114657,0,Static Historical,0.0,0.0,0.0,1.0,14.24,0.444
+RF,10,Thu-W2,Thursday,114657,0,"Sliding-Window (W=3, Unweighted)",0.0,0.0,6e-05,0.99997,16.52,0.509
+RF,10,Thu-W2,Thursday,114657,0,"Sliding-Window (W=3, Cost-Sensitive)",0.0,0.0,4e-05,0.99998,20.82,0.509
+RF,11,Thu-W3,Thursday,114656,28,Static Historical,0.0,0.0,3e-05,0.49993,14.24,0.445
+RF,11,Thu-W3,Thursday,114656,28,"Sliding-Window (W=3, Unweighted)",0.0,0.0,1e-05,0.49994,13.51,0.58
+RF,11,Thu-W3,Thursday,114656,28,"Sliding-Window (W=3, Cost-Sensitive)",0.0,0.0,0.0,0.49994,16.62,0.58
+RF,12,Thu-W4,Thursday,114656,8,Static Historical,0.0,0.0,4e-05,0.49997,14.24,0.421
+RF,12,Thu-W4,Thursday,114656,8,"Sliding-Window (W=3, Unweighted)",0.85714,0.75,0.0,0.92857,14.78,0.616
+RF,12,Thu-W4,Thursday,114656,8,"Sliding-Window (W=3, Cost-Sensitive)",0.85714,0.75,0.0,0.92857,15.44,0.616
+RF,13,Fri-W1,Friday,175680,1697,Static Historical,0.0,0.0,0.0,0.49757,14.24,0.691
+RF,13,Fri-W1,Friday,175680,1697,"Sliding-Window (W=3, Unweighted)",0.0,0.0,0.0,0.49757,9.83,0.55
+RF,13,Fri-W1,Friday,175680,1697,"Sliding-Window (W=3, Cost-Sensitive)",0.0,0.0,0.0,0.49757,10.31,0.55
+RF,14,Fri-W2,Friday,175680,71230,Static Historical,0.0,0.0,0.0,0.24858,14.24,0.668
+RF,14,Fri-W2,Friday,175680,71230,"Sliding-Window (W=3, Unweighted)",0.0072,0.00364,0.00458,0.42145,11.75,0.946
+RF,14,Fri-W2,Friday,175680,71230,"Sliding-Window (W=3, Cost-Sensitive)",0.0072,0.00364,0.00471,0.41903,14.28,0.946
+RF,15,Fri-W3,Friday,175679,111698,Static Historical,0.0,0.0,0.0,0.17798,14.24,1.238
+RF,15,Fri-W3,Friday,175679,111698,"Sliding-Window (W=3, Unweighted)",0.94141,0.89138,0.00408,0.616,14.54,0.884
+RF,15,Fri-W3,Friday,175679,111698,"Sliding-Window (W=3, Cost-Sensitive)",0.94017,0.8892,0.00414,0.61587,17.56,0.884
+RF,16,Fri-W4,Friday,175679,104160,Static Historical,0.0,0.0,0.0,0.28932,14.24,0.652
+RF,16,Fri-W4,Friday,175679,104160,"Sliding-Window (W=3, Unweighted)",0.99874,0.99804,0.00081,0.99859,15.09,0.812
+RF,16,Fri-W4,Friday,175679,104160,"Sliding-Window (W=3, Cost-Sensitive)",0.99879,0.99819,0.00087,0.99867,17.48,0.812
+LinearSVM,3,Tue-W3,Tuesday,111411,1010,Static Historical,0.92406,1.0,0.0015,0.96141,11.21,0.564
+LinearSVM,3,Tue-W3,Tuesday,111411,1010,"Sliding-Window (W=3, Unweighted)",0.93992,0.99901,0.00116,0.96939,7.26,0.612
+LinearSVM,3,Tue-W3,Tuesday,111411,1010,"Sliding-Window (W=3, Cost-Sensitive)",0.92153,1.0,0.00156,0.96055,4.91,0.612
+LinearSVM,4,Tue-W4,Tuesday,111411,1914,Static Historical,0.96463,0.99739,0.00123,0.98199,11.21,0.448
+LinearSVM,4,Tue-W4,Tuesday,111411,1914,"Sliding-Window (W=3, Unweighted)",0.97125,0.99739,0.00099,0.98537,5.09,0.552
+LinearSVM,4,Tue-W4,Tuesday,111411,1914,"Sliding-Window (W=3, Cost-Sensitive)",0.97002,0.99739,0.00103,0.98474,5.17,0.552
+LinearSVM,5,Wed-W1,Wednesday,172852,104353,Static Historical,0.10274,0.05423,0.00213,0.14509,11.21,0.845
+LinearSVM,5,Wed-W1,Wednesday,172852,104353,"Sliding-Window (W=3, Unweighted)",0.01404,0.00708,0.00247,0.14209,6.3,0.812
+LinearSVM,5,Wed-W1,Wednesday,172852,104353,"Sliding-Window (W=3, Cost-Sensitive)",0.03689,0.01882,0.0022,0.14285,5.73,0.812
+LinearSVM,6,Wed-W2,Wednesday,172852,138184,Static Historical,0.06361,0.03286,0.00124,0.11375,11.21,0.807
+LinearSVM,6,Wed-W2,Wednesday,172852,138184,"Sliding-Window (W=3, Unweighted)",0.98669,0.97663,0.01191,0.64479,13.7,2.316
+LinearSVM,6,Wed-W2,Wednesday,172852,138184,"Sliding-Window (W=3, Cost-Sensitive)",0.98992,0.98405,0.01627,0.6498,104.03,2.316
+LinearSVM,7,Wed-W3,Wednesday,172851,252,Static Historical,0.0,0.0,0.00218,0.49909,11.21,2.06
+LinearSVM,7,Wed-W3,Wednesday,172851,252,"Sliding-Window (W=3, Unweighted)",0.1538,1.0,0.01607,0.93269,21.62,1.419
+LinearSVM,7,Wed-W3,Wednesday,172851,252,"Sliding-Window (W=3, Cost-Sensitive)",0.11806,1.0,0.02181,0.87458,16.96,1.419
+LinearSVM,8,Wed-W4,Wednesday,172851,8934,Static Historical,0.00022,0.00011,0.00113,0.3243,11.21,1.179
+LinearSVM,8,Wed-W4,Wednesday,172851,8934,"Sliding-Window (W=3, Unweighted)",0.97771,0.98455,0.0016,0.59784,15.11,1.64
+LinearSVM,8,Wed-W4,Wednesday,172851,8934,"Sliding-Window (W=3, Cost-Sensitive)",0.95998,0.99877,0.00447,0.60147,12.78,1.64
+LinearSVM,9,Thu-W1,Thursday,114657,2180,Static Historical,0.0,0.0,0.00156,0.24741,11.21,0.579
+LinearSVM,9,Thu-W1,Thursday,114657,2180,"Sliding-Window (W=3, Unweighted)",0.01943,0.01239,0.00509,0.24699,7.33,0.934
+LinearSVM,9,Thu-W1,Thursday,114657,2180,"Sliding-Window (W=3, Cost-Sensitive)",0.02457,0.01651,0.00635,0.24684,8.45,0.934
+LinearSVM,10,Thu-W2,Thursday,114657,0,Static Historical,0.0,0.0,0.00278,0.99861,11.21,0.556
+LinearSVM,10,Thu-W2,Thursday,114657,0,"Sliding-Window (W=3, Unweighted)",0.0,0.0,0.00188,0.99906,14.18,1.027
+LinearSVM,10,Thu-W2,Thursday,114657,0,"Sliding-Window (W=3, Cost-Sensitive)",0.0,0.0,0.01245,0.99374,12.28,1.027
+LinearSVM,11,Thu-W3,Thursday,114656,28,Static Historical,0.0,0.0,0.00486,0.49872,11.21,0.472
+LinearSVM,11,Thu-W3,Thursday,114656,28,"Sliding-Window (W=3, Unweighted)",0.0,0.0,0.00217,0.4994,13.1,0.909
+LinearSVM,11,Thu-W3,Thursday,114656,28,"Sliding-Window (W=3, Cost-Sensitive)",0.0,0.0,0.01054,0.49729,12.71,0.909
+LinearSVM,12,Thu-W4,Thursday,114656,8,Static Historical,0.0,0.0,0.00438,0.49889,11.21,0.777
+LinearSVM,12,Thu-W4,Thursday,114656,8,"Sliding-Window (W=3, Unweighted)",0.21429,0.375,0.00015,0.77268,11.94,0.947
+LinearSVM,12,Thu-W4,Thursday,114656,8,"Sliding-Window (W=3, Cost-Sensitive)",0.01316,0.875,0.00915,0.52494,16.21,0.947
+LinearSVM,13,Fri-W1,Friday,175680,1697,Static Historical,0.0,0.0,0.00128,0.49725,11.21,1.096
+LinearSVM,13,Fri-W1,Friday,175680,1697,"Sliding-Window (W=3, Unweighted)",0.0,0.0,6e-05,0.49756,3.65,0.952
+LinearSVM,13,Fri-W1,Friday,175680,1697,"Sliding-Window (W=3, Cost-Sensitive)",0.02032,0.02593,0.01489,0.49389,8.86,0.952
+LinearSVM,14,Fri-W2,Friday,175680,71230,Static Historical,0.02033,0.0103,0.00236,0.24886,11.21,1.082
+LinearSVM,14,Fri-W2,Friday,175680,71230,"Sliding-Window (W=3, Unweighted)",0.07339,0.03837,0.00493,0.29949,8.6,1.021
+LinearSVM,14,Fri-W2,Friday,175680,71230,"Sliding-Window (W=3, Cost-Sensitive)",0.9555,0.99003,0.05608,0.32485,20.06,1.021
+LinearSVM,15,Fri-W3,Friday,175679,111698,Static Historical,0.02992,0.0152,0.0017,0.17902,11.21,1.025
+LinearSVM,15,Fri-W3,Friday,175679,111698,"Sliding-Window (W=3, Unweighted)",0.87692,0.7837,0.00644,0.61205,11.43,1.611
+LinearSVM,15,Fri-W3,Friday,175679,111698,"Sliding-Window (W=3, Cost-Sensitive)",0.86658,0.78568,0.04819,0.60585,13.12,1.611
+LinearSVM,16,Fri-W4,Friday,175679,104160,Static Historical,0.00048,0.00024,0.00141,0.28906,11.21,1.425
+LinearSVM,16,Fri-W4,Friday,175679,104160,"Sliding-Window (W=3, Unweighted)",0.99651,0.99865,0.00822,0.99703,8.49,1.364
+LinearSVM,16,Fri-W4,Friday,175679,104160,"Sliding-Window (W=3, Cost-Sensitive)",0.98953,0.99928,0.02975,0.99182,10.87,1.364
+LR,3,Tue-W3,Tuesday,111411,1010,Static Historical,0.91652,1.0,0.00167,0.96267,11.11,0.948
+LR,3,Tue-W3,Tuesday,111411,1010,"Sliding-Window (W=3, Unweighted)",0.90901,0.99901,0.00182,0.95425,6.7,0.583
+LR,3,Tue-W3,Tuesday,111411,1010,"Sliding-Window (W=3, Cost-Sensitive)",0.91486,1.0,0.0017,0.96118,7.65,0.583
+LR,4,Tue-W4,Tuesday,111411,1914,Static Historical,0.95864,0.99896,0.00149,0.98257,11.11,0.627
+LR,4,Tue-W4,Tuesday,111411,1914,"Sliding-Window (W=3, Unweighted)",0.97047,0.98746,0.00083,0.9851,3.85,0.388
+LR,4,Tue-W4,Tuesday,111411,1914,"Sliding-Window (W=3, Cost-Sensitive)",0.95888,0.99896,0.00148,0.98282,4.82,0.388
+LR,5,Wed-W1,Wednesday,172852,104353,Static Historical,0.04821,0.02474,0.00248,0.14319,11.11,0.861
+LR,5,Wed-W1,Wednesday,172852,104353,"Sliding-Window (W=3, Unweighted)",0.00388,0.00195,0.00231,0.14179,3.37,0.643
+LR,5,Wed-W1,Wednesday,172852,104353,"Sliding-Window (W=3, Cost-Sensitive)",0.01143,0.00576,0.00267,0.14199,4.95,0.643
+LR,6,Wed-W2,Wednesday,172852,138184,Static Historical,0.00014,7e-05,0.00141,0.11125,11.11,0.904
+LR,6,Wed-W2,Wednesday,172852,138184,"Sliding-Window (W=3, Unweighted)",0.98295,0.96821,0.00715,0.63942,8.77,0.722
+LR,6,Wed-W2,Wednesday,172852,138184,"Sliding-Window (W=3, Cost-Sensitive)",0.98756,0.97936,0.0161,0.64662,8.98,0.722
+LR,7,Wed-W3,Wednesday,172851,252,Static Historical,0.0,0.0,0.00236,0.49905,11.11,0.629
+LR,7,Wed-W3,Wednesday,172851,252,"Sliding-Window (W=3, Unweighted)",0.2141,0.9881,0.01057,0.9593,9.64,0.719
+LR,7,Wed-W3,Wednesday,172851,252,"Sliding-Window (W=3, Cost-Sensitive)",0.13877,1.0,0.01812,0.84788,9.2,0.719
+LR,8,Wed-W4,Wednesday,172851,8934,Static Historical,0.0,0.0,0.00142,0.32425,11.11,0.712
+LR,8,Wed-W4,Wednesday,172851,8934,"Sliding-Window (W=3, Unweighted)",0.91775,0.96295,0.00739,0.59567,8.91,0.626
+LR,8,Wed-W4,Wednesday,172851,8934,"Sliding-Window (W=3, Cost-Sensitive)",0.95686,0.9794,0.00369,0.60119,8.23,0.626
+LR,9,Thu-W1,Thursday,114657,2180,Static Historical,0.0,0.0,0.00163,0.2474,11.11,0.523
+LR,9,Thu-W1,Thursday,114657,2180,"Sliding-Window (W=3, Unweighted)",0.01863,0.01101,0.00331,0.24721,4.76,0.5
+LR,9,Thu-W1,Thursday,114657,2180,"Sliding-Window (W=3, Cost-Sensitive)",0.02392,0.01514,0.00485,0.24703,5.38,0.5
+LR,10,Thu-W2,Thursday,114657,0,Static Historical,0.0,0.0,0.00305,0.99847,11.11,0.413
+LR,10,Thu-W2,Thursday,114657,0,"Sliding-Window (W=3, Unweighted)",0.0,0.0,0.00067,0.99966,7.13,0.582
+LR,10,Thu-W2,Thursday,114657,0,"Sliding-Window (W=3, Cost-Sensitive)",0.0,0.0,0.02589,0.98688,9.23,0.582
+LR,11,Thu-W3,Thursday,114656,28,Static Historical,0.0,0.0,0.00582,0.49848,11.11,0.498
+LR,11,Thu-W3,Thursday,114656,28,"Sliding-Window (W=3, Unweighted)",0.0,0.0,0.00138,0.49959,7.84,0.471
+LR,11,Thu-W3,Thursday,114656,28,"Sliding-Window (W=3, Cost-Sensitive)",0.00152,0.14286,0.04559,0.48828,9.09,0.471
+LR,12,Thu-W4,Thursday,114656,8,Static Historical,0.0,0.0,0.00542,0.49862,11.11,0.608
+LR,12,Thu-W4,Thursday,114656,8,"Sliding-Window (W=3, Unweighted)",0.26667,0.75,0.00027,0.89993,7.06,0.505
+LR,12,Thu-W4,Thursday,114656,8,"Sliding-Window (W=3, Cost-Sensitive)",0.00431,0.875,0.02818,0.49781,8.61,0.505
+LR,13,Fri-W1,Friday,175680,1697,Static Historical,0.0,0.0,0.00156,0.49718,11.11,0.572
+LR,13,Fri-W1,Friday,175680,1697,"Sliding-Window (W=3, Unweighted)",0.0,0.0,6e-05,0.49756,1.12,0.841
+LR,13,Fri-W1,Friday,175680,1697,"Sliding-Window (W=3, Cost-Sensitive)",0.00141,0.00177,0.01465,0.49389,4.72,0.841
+LR,14,Fri-W2,Friday,175680,71230,Static Historical,0.04128,0.02127,0.00624,0.24895,11.11,0.829
+LR,14,Fri-W2,Friday,175680,71230,"Sliding-Window (W=3, Unweighted)",0.0072,0.00364,0.00478,0.41735,6.26,0.693
+LR,14,Fri-W2,Friday,175680,71230,"Sliding-Window (W=3, Cost-Sensitive)",0.56771,0.43747,0.07071,0.27248,6.32,0.693
+LR,15,Fri-W3,Friday,175679,111698,Static Historical,0.06174,0.03189,0.00213,0.18038,11.11,0.873
+LR,15,Fri-W3,Friday,175679,111698,"Sliding-Window (W=3, Unweighted)",0.87741,0.78614,0.01014,0.61214,6.96,0.718
+LR,15,Fri-W3,Friday,175679,111698,"Sliding-Window (W=3, Cost-Sensitive)",0.87427,0.79604,0.04364,0.60663,7.25,0.718
+LR,16,Fri-W4,Friday,175679,104160,Static Historical,0.0,0.0,0.00144,0.28902,11.11,0.812
+LR,16,Fri-W4,Friday,175679,104160,"Sliding-Window (W=3, Unweighted)",0.99798,0.99841,0.00357,0.99808,6.75,0.863
+LR,16,Fri-W4,Friday,175679,104160,"Sliding-Window (W=3, Cost-Sensitive)",0.98853,0.99915,0.03252,0.99108,7.11,0.863

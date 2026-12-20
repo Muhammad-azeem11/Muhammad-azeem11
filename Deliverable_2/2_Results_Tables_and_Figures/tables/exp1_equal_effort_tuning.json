@@ -1,0 +1,1317 @@
+{
+  "tuning_pool_rows": 58421,
+  "budget_per_family": 6,
+  "inner_folds": 3,
+  "best_configs": {
+    "Baseline_Unweighted": {
+      "DT": {
+        "regime": "Baseline_Unweighted",
+        "model_family": "DT",
+        "config_id": 6,
+        "params": {
+          "criterion": "entropy",
+          "max_depth": 28
+        },
+        "params_str": "criterion=entropy, max_depth=28",
+        "cv_macro_f1_mean": 0.89033,
+        "cv_macro_f1_std": 0.00244,
+        "cv_rare5_f1_mean": 0.73427,
+        "cv_weighted_f1_mean": 0.98443,
+        "cv_benign_fpr_mean": 0.00353,
+        "mean_fit_sec": 1.94
+      },
+      "RF": {
+        "regime": "Baseline_Unweighted",
+        "model_family": "RF",
+        "config_id": 6,
+        "params": {
+          "criterion": "entropy",
+          "max_depth": 30
+        },
+        "params_str": "criterion=entropy, max_depth=30",
+        "cv_macro_f1_mean": 0.89019,
+        "cv_macro_f1_std": 0.01191,
+        "cv_rare5_f1_mean": 0.72405,
+        "cv_weighted_f1_mean": 0.98565,
+        "cv_benign_fpr_mean": 0.00173,
+        "mean_fit_sec": 2.71
+      },
+      "LinearSVM": {
+        "regime": "Baseline_Unweighted",
+        "model_family": "LinearSVM",
+        "config_id": 6,
+        "params": {
+          "C": 5.0
+        },
+        "params_str": "C=5.0",
+        "cv_macro_f1_mean": 0.7471,
+        "cv_macro_f1_std": 0.05098,
+        "cv_rare5_f1_mean": 0.32473,
+        "cv_weighted_f1_mean": 0.96159,
+        "cv_benign_fpr_mean": 0.01173,
+        "mean_fit_sec": 15.08
+      },
+      "LR": {
+        "regime": "Baseline_Unweighted",
+        "model_family": "LR",
+        "config_id": 6,
+        "params": {
+          "C": 5.0
+        },
+        "params_str": "C=5.0",
+        "cv_macro_f1_mean": 0.79884,
+        "cv_macro_f1_std": 0.0033,
+        "cv_rare5_f1_mean": 0.47596,
+        "cv_weighted_f1_mean": 0.96494,
+        "cv_benign_fpr_mean": 0.01006,
+        "mean_fit_sec": 2.26
+      }
+    },
+    "Extension_CostSensitive": {
+      "DT": {
+        "regime": "Extension_CostSensitive",
+        "model_family": "DT",
+        "config_id": 2,
+        "params": {
+          "criterion": "gini",
+          "max_depth": 22
+        },
+        "params_str": "criterion=gini, max_depth=22",
+        "cv_macro_f1_mean": 0.91162,
+        "cv_macro_f1_std": 0.00751,
+        "cv_rare5_f1_mean": 0.80506,
+        "cv_weighted_f1_mean": 0.98413,
+        "cv_benign_fpr_mean": 0.0039,
+        "mean_fit_sec": 1.29
+      },
+      "RF": {
+        "regime": "Extension_CostSensitive",
+        "model_family": "RF",
+        "config_id": 4,
+        "params": {
+          "criterion": "entropy",
+          "max_depth": 18
+        },
+        "params_str": "criterion=entropy, max_depth=18",
+        "cv_macro_f1_mean": 0.8893,
+        "cv_macro_f1_std": 0.01512,
+        "cv_rare5_f1_mean": 0.73182,
+        "cv_weighted_f1_mean": 0.98491,
+        "cv_benign_fpr_mean": 0.00343,
+        "mean_fit_sec": 3.26
+      },
+      "LinearSVM": {
+        "regime": "Extension_CostSensitive",
+        "model_family": "LinearSVM",
+        "config_id": 6,
+        "params": {
+          "C": 5.0
+        },
+        "params_str": "C=5.0",
+        "cv_macro_f1_mean": 0.73822,
+        "cv_macro_f1_std": 0.01017,
+        "cv_rare5_f1_mean": 0.31259,
+        "cv_weighted_f1_mean": 0.95242,
+        "cv_benign_fpr_mean": 0.05456,
+        "mean_fit_sec": 18.61
+      },
+      "LR": {
+        "regime": "Extension_CostSensitive",
+        "model_family": "LR",
+        "config_id": 5,
+        "params": {
+          "C": 2.0
+        },
+        "params_str": "C=2.0",
+        "cv_macro_f1_mean": 0.71776,
+        "cv_macro_f1_std": 0.00083,
+        "cv_rare5_f1_mean": 0.40553,
+        "cv_weighted_f1_mean": 0.91569,
+        "cv_benign_fpr_mean": 0.11079,
+        "mean_fit_sec": 1.71
+      }
+    },
+    "Extension_HybridResampled": {
+      "DT": {
+        "regime": "Extension_HybridResampled",
+        "model_family": "DT",
+        "config_id": 3,
+        "params": {
+          "criterion": "gini",
+          "max_depth": 28
+        },
+        "params_str": "criterion=gini, max_depth=28",
+        "cv_macro_f1_mean": 0.89369,
+        "cv_macro_f1_std": 0.00089,
+        "cv_rare5_f1_mean": 0.74795,
+        "cv_weighted_f1_mean": 0.98408,
+        "cv_benign_fpr_mean": 0.00493,
+        "mean_fit_sec": 1.01
+      },
+      "RF": {
+        "regime": "Extension_HybridResampled",
+        "model_family": "RF",
+        "config_id": 4,
+        "params": {
+          "criterion": "entropy",
+          "max_depth": 18
+        },
+        "params_str": "criterion=entropy, max_depth=18",
+        "cv_macro_f1_mean": 0.90465,
+        "cv_macro_f1_std": 0.01516,
+        "cv_rare5_f1_mean": 0.76521,
+        "cv_weighted_f1_mean": 0.98595,
+        "cv_benign_fpr_mean": 0.0021,
+        "mean_fit_sec": 2.05
+      },
+      "LinearSVM": {
+        "regime": "Extension_HybridResampled",
+        "model_family": "LinearSVM",
+        "config_id": 5,
+        "params": {
+          "C": 2.0
+        },
+        "params_str": "C=2.0",
+        "cv_macro_f1_mean": 0.77631,
+        "cv_macro_f1_std": 0.01921,
+        "cv_rare5_f1_mean": 0.41477,
+        "cv_weighted_f1_mean": 0.96146,
+        "cv_benign_fpr_mean": 0.01941,
+        "mean_fit_sec": 14.11
+      },
+      "LR": {
+        "regime": "Extension_HybridResampled",
+        "model_family": "LR",
+        "config_id": 5,
+        "params": {
+          "C": 2.0
+        },
+        "params_str": "C=2.0",
+        "cv_macro_f1_mean": 0.80424,
+        "cv_macro_f1_std": 0.0118,
+        "cv_rare5_f1_mean": 0.5033,
+        "cv_weighted_f1_mean": 0.96256,
+        "cv_benign_fpr_mean": 0.01739,
+        "mean_fit_sec": 1.45
+      }
+    }
+  },
+  "all_candidates": [
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "DT",
+      "config_id": 1,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 16
+      },
+      "params_str": "criterion=gini, max_depth=16",
+      "cv_macro_f1_mean": 0.87505,
+      "cv_macro_f1_std": 0.00818,
+      "cv_rare5_f1_mean": 0.68012,
+      "cv_weighted_f1_mean": 0.98411,
+      "cv_benign_fpr_mean": 0.00355,
+      "mean_fit_sec": 1.33
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "DT",
+      "config_id": 2,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 22
+      },
+      "params_str": "criterion=gini, max_depth=22",
+      "cv_macro_f1_mean": 0.88836,
+      "cv_macro_f1_std": 0.01624,
+      "cv_rare5_f1_mean": 0.72754,
+      "cv_weighted_f1_mean": 0.98462,
+      "cv_benign_fpr_mean": 0.0033,
+      "mean_fit_sec": 1.42
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "DT",
+      "config_id": 3,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 28
+      },
+      "params_str": "criterion=gini, max_depth=28",
+      "cv_macro_f1_mean": 0.88979,
+      "cv_macro_f1_std": 0.00984,
+      "cv_rare5_f1_mean": 0.73373,
+      "cv_weighted_f1_mean": 0.98452,
+      "cv_benign_fpr_mean": 0.00343,
+      "mean_fit_sec": 1.37
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "DT",
+      "config_id": 4,
+      "params": {
+        "criterion": "entropy",
+        "max_depth": 16
+      },
+      "params_str": "criterion=entropy, max_depth=16",
+      "cv_macro_f1_mean": 0.87587,
+      "cv_macro_f1_std": 0.01142,
+      "cv_rare5_f1_mean": 0.67629,
+      "cv_weighted_f1_mean": 0.98469,
+      "cv_benign_fpr_mean": 0.00323,
+      "mean_fit_sec": 1.86
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "DT",
+      "config_id": 5,
+      "params": {
+        "criterion": "entropy",
+        "max_depth": 22
+      },
+      "params_str": "criterion=entropy, max_depth=22",
+      "cv_macro_f1_mean": 0.88114,
+      "cv_macro_f1_std": 0.02064,
+      "cv_rare5_f1_mean": 0.70776,
+      "cv_weighted_f1_mean": 0.98406,
+      "cv_benign_fpr_mean": 0.00338,
+      "mean_fit_sec": 1.79
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "DT",
+      "config_id": 6,
+      "params": {
+        "criterion": "entropy",
+        "max_depth": 28
+      },
+      "params_str": "criterion=entropy, max_depth=28",
+      "cv_macro_f1_mean": 0.89033,
+      "cv_macro_f1_std": 0.00244,
+      "cv_rare5_f1_mean": 0.73427,
+      "cv_weighted_f1_mean": 0.98443,
+      "cv_benign_fpr_mean": 0.00353,
+      "mean_fit_sec": 1.94
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "RF",
+      "config_id": 1,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 18
+      },
+      "params_str": "criterion=gini, max_depth=18",
+      "cv_macro_f1_mean": 0.87491,
+      "cv_macro_f1_std": 0.01558,
+      "cv_rare5_f1_mean": 0.67052,
+      "cv_weighted_f1_mean": 0.98521,
+      "cv_benign_fpr_mean": 0.0016,
+      "mean_fit_sec": 1.9
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "RF",
+      "config_id": 2,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 24
+      },
+      "params_str": "criterion=gini, max_depth=24",
+      "cv_macro_f1_mean": 0.87169,
+      "cv_macro_f1_std": 0.01136,
+      "cv_rare5_f1_mean": 0.66819,
+      "cv_weighted_f1_mean": 0.9853,
+      "cv_benign_fpr_mean": 0.00168,
+      "mean_fit_sec": 1.78
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "RF",
+      "config_id": 3,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 30
+      },
+      "params_str": "criterion=gini, max_depth=30",
+      "cv_macro_f1_mean": 0.87154,
+      "cv_macro_f1_std": 0.01244,
+      "cv_rare5_f1_mean": 0.66996,
+      "cv_weighted_f1_mean": 0.98505,
+      "cv_benign_fpr_mean": 0.00163,
+      "mean_fit_sec": 1.87
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "RF",
+      "config_id": 4,
+      "params": {
+        "criterion": "entropy",
+        "max_depth": 18
+      },
+      "params_str": "criterion=entropy, max_depth=18",
+      "cv_macro_f1_mean": 0.87999,
+      "cv_macro_f1_std": 0.01751,
+      "cv_rare5_f1_mean": 0.68666,
+      "cv_weighted_f1_mean": 0.98544,
+      "cv_benign_fpr_mean": 0.00158,
+      "mean_fit_sec": 2.47
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "RF",
+      "config_id": 5,
+      "params": {
+        "criterion": "entropy",
+        "max_depth": 24
+      },
+      "params_str": "criterion=entropy, max_depth=24",
+      "cv_macro_f1_mean": 0.88446,
+      "cv_macro_f1_std": 0.00329,
+      "cv_rare5_f1_mean": 0.70523,
+      "cv_weighted_f1_mean": 0.98559,
+      "cv_benign_fpr_mean": 0.00175,
+      "mean_fit_sec": 2.9
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "RF",
+      "config_id": 6,
+      "params": {
+        "criterion": "entropy",
+        "max_depth": 30
+      },
+      "params_str": "criterion=entropy, max_depth=30",
+      "cv_macro_f1_mean": 0.89019,
+      "cv_macro_f1_std": 0.01191,
+      "cv_rare5_f1_mean": 0.72405,
+      "cv_weighted_f1_mean": 0.98565,
+      "cv_benign_fpr_mean": 0.00173,
+      "mean_fit_sec": 2.71
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "LinearSVM",
+      "config_id": 1,
+      "params": {
+        "C": 0.05
+      },
+      "params_str": "C=0.05",
+      "cv_macro_f1_mean": 0.67254,
+      "cv_macro_f1_std": 0.00745,
+      "cv_rare5_f1_mean": 0.15054,
+      "cv_weighted_f1_mean": 0.95156,
+      "cv_benign_fpr_mean": 0.01403,
+      "mean_fit_sec": 9.21
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "LinearSVM",
+      "config_id": 2,
+      "params": {
+        "C": 0.1
+      },
+      "params_str": "C=0.1",
+      "cv_macro_f1_mean": 0.68831,
+      "cv_macro_f1_std": 0.0259,
+      "cv_rare5_f1_mean": 0.18567,
+      "cv_weighted_f1_mean": 0.95458,
+      "cv_benign_fpr_mean": 0.01333,
+      "mean_fit_sec": 9.44
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "LinearSVM",
+      "config_id": 3,
+      "params": {
+        "C": 0.5
+      },
+      "params_str": "C=0.5",
+      "cv_macro_f1_mean": 0.71475,
+      "cv_macro_f1_std": 0.02994,
+      "cv_rare5_f1_mean": 0.24238,
+      "cv_weighted_f1_mean": 0.95907,
+      "cv_benign_fpr_mean": 0.01218,
+      "mean_fit_sec": 10.75
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "LinearSVM",
+      "config_id": 4,
+      "params": {
+        "C": 1.0
+      },
+      "params_str": "C=1.0",
+      "cv_macro_f1_mean": 0.7118,
+      "cv_macro_f1_std": 0.02486,
+      "cv_rare5_f1_mean": 0.22579,
+      "cv_weighted_f1_mean": 0.96045,
+      "cv_benign_fpr_mean": 0.01138,
+      "mean_fit_sec": 11.71
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "LinearSVM",
+      "config_id": 5,
+      "params": {
+        "C": 2.0
+      },
+      "params_str": "C=2.0",
+      "cv_macro_f1_mean": 0.73143,
+      "cv_macro_f1_std": 0.04094,
+      "cv_rare5_f1_mean": 0.28002,
+      "cv_weighted_f1_mean": 0.96139,
+      "cv_benign_fpr_mean": 0.01143,
+      "mean_fit_sec": 12.37
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "LinearSVM",
+      "config_id": 6,
+      "params": {
+        "C": 5.0
+      },
+      "params_str": "C=5.0",
+      "cv_macro_f1_mean": 0.7471,
+      "cv_macro_f1_std": 0.05098,
+      "cv_rare5_f1_mean": 0.32473,
+      "cv_weighted_f1_mean": 0.96159,
+      "cv_benign_fpr_mean": 0.01173,
+      "mean_fit_sec": 15.08
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "LR",
+      "config_id": 1,
+      "params": {
+        "C": 0.05
+      },
+      "params_str": "C=0.05",
+      "cv_macro_f1_mean": 0.74267,
+      "cv_macro_f1_std": 0.0078,
+      "cv_rare5_f1_mean": 0.3603,
+      "cv_weighted_f1_mean": 0.95367,
+      "cv_benign_fpr_mean": 0.01568,
+      "mean_fit_sec": 2.12
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "LR",
+      "config_id": 2,
+      "params": {
+        "C": 0.1
+      },
+      "params_str": "C=0.1",
+      "cv_macro_f1_mean": 0.76276,
+      "cv_macro_f1_std": 0.01206,
+      "cv_rare5_f1_mean": 0.40435,
+      "cv_weighted_f1_mean": 0.95689,
+      "cv_benign_fpr_mean": 0.01368,
+      "mean_fit_sec": 2.92
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "LR",
+      "config_id": 3,
+      "params": {
+        "C": 0.5
+      },
+      "params_str": "C=0.5",
+      "cv_macro_f1_mean": 0.7839,
+      "cv_macro_f1_std": 0.02151,
+      "cv_rare5_f1_mean": 0.44054,
+      "cv_weighted_f1_mean": 0.96298,
+      "cv_benign_fpr_mean": 0.01073,
+      "mean_fit_sec": 1.83
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "LR",
+      "config_id": 4,
+      "params": {
+        "C": 1.0
+      },
+      "params_str": "C=1.0",
+      "cv_macro_f1_mean": 0.78853,
+      "cv_macro_f1_std": 0.01602,
+      "cv_rare5_f1_mean": 0.45035,
+      "cv_weighted_f1_mean": 0.96401,
+      "cv_benign_fpr_mean": 0.01073,
+      "mean_fit_sec": 1.82
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "LR",
+      "config_id": 5,
+      "params": {
+        "C": 2.0
+      },
+      "params_str": "C=2.0",
+      "cv_macro_f1_mean": 0.78805,
+      "cv_macro_f1_std": 0.01971,
+      "cv_rare5_f1_mean": 0.44647,
+      "cv_weighted_f1_mean": 0.96439,
+      "cv_benign_fpr_mean": 0.01023,
+      "mean_fit_sec": 1.59
+    },
+    {
+      "regime": "Baseline_Unweighted",
+      "model_family": "LR",
+      "config_id": 6,
+      "params": {
+        "C": 5.0
+      },
+      "params_str": "C=5.0",
+      "cv_macro_f1_mean": 0.79884,
+      "cv_macro_f1_std": 0.0033,
+      "cv_rare5_f1_mean": 0.47596,
+      "cv_weighted_f1_mean": 0.96494,
+      "cv_benign_fpr_mean": 0.01006,
+      "mean_fit_sec": 2.26
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "DT",
+      "config_id": 1,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 16
+      },
+      "params_str": "criterion=gini, max_depth=16",
+      "cv_macro_f1_mean": 0.8901,
+      "cv_macro_f1_std": 0.01122,
+      "cv_rare5_f1_mean": 0.75503,
+      "cv_weighted_f1_mean": 0.97932,
+      "cv_benign_fpr_mean": 0.01066,
+      "mean_fit_sec": 1.21
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "DT",
+      "config_id": 2,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 22
+      },
+      "params_str": "criterion=gini, max_depth=22",
+      "cv_macro_f1_mean": 0.91162,
+      "cv_macro_f1_std": 0.00751,
+      "cv_rare5_f1_mean": 0.80506,
+      "cv_weighted_f1_mean": 0.98413,
+      "cv_benign_fpr_mean": 0.0039,
+      "mean_fit_sec": 1.29
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "DT",
+      "config_id": 3,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 28
+      },
+      "params_str": "criterion=gini, max_depth=28",
+      "cv_macro_f1_mean": 0.90978,
+      "cv_macro_f1_std": 0.00846,
+      "cv_rare5_f1_mean": 0.79718,
+      "cv_weighted_f1_mean": 0.98404,
+      "cv_benign_fpr_mean": 0.00393,
+      "mean_fit_sec": 1.3
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "DT",
+      "config_id": 4,
+      "params": {
+        "criterion": "entropy",
+        "max_depth": 16
+      },
+      "params_str": "criterion=entropy, max_depth=16",
+      "cv_macro_f1_mean": 0.88767,
+      "cv_macro_f1_std": 0.02857,
+      "cv_rare5_f1_mean": 0.74087,
+      "cv_weighted_f1_mean": 0.98444,
+      "cv_benign_fpr_mean": 0.00323,
+      "mean_fit_sec": 1.52
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "DT",
+      "config_id": 5,
+      "params": {
+        "criterion": "entropy",
+        "max_depth": 22
+      },
+      "params_str": "criterion=entropy, max_depth=22",
+      "cv_macro_f1_mean": 0.89209,
+      "cv_macro_f1_std": 0.01777,
+      "cv_rare5_f1_mean": 0.75255,
+      "cv_weighted_f1_mean": 0.98421,
+      "cv_benign_fpr_mean": 0.00318,
+      "mean_fit_sec": 1.42
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "DT",
+      "config_id": 6,
+      "params": {
+        "criterion": "entropy",
+        "max_depth": 28
+      },
+      "params_str": "criterion=entropy, max_depth=28",
+      "cv_macro_f1_mean": 0.89494,
+      "cv_macro_f1_std": 0.01791,
+      "cv_rare5_f1_mean": 0.75303,
+      "cv_weighted_f1_mean": 0.98513,
+      "cv_benign_fpr_mean": 0.003,
+      "mean_fit_sec": 1.84
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "RF",
+      "config_id": 1,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 18
+      },
+      "params_str": "criterion=gini, max_depth=18",
+      "cv_macro_f1_mean": 0.88288,
+      "cv_macro_f1_std": 0.02189,
+      "cv_rare5_f1_mean": 0.71138,
+      "cv_weighted_f1_mean": 0.98376,
+      "cv_benign_fpr_mean": 0.00583,
+      "mean_fit_sec": 2.16
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "RF",
+      "config_id": 2,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 24
+      },
+      "params_str": "criterion=gini, max_depth=24",
+      "cv_macro_f1_mean": 0.88325,
+      "cv_macro_f1_std": 0.01978,
+      "cv_rare5_f1_mean": 0.7051,
+      "cv_weighted_f1_mean": 0.98538,
+      "cv_benign_fpr_mean": 0.00253,
+      "mean_fit_sec": 2.35
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "RF",
+      "config_id": 3,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 30
+      },
+      "params_str": "criterion=gini, max_depth=30",
+      "cv_macro_f1_mean": 0.88047,
+      "cv_macro_f1_std": 0.02021,
+      "cv_rare5_f1_mean": 0.69643,
+      "cv_weighted_f1_mean": 0.98535,
+      "cv_benign_fpr_mean": 0.0019,
+      "mean_fit_sec": 2.2
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "RF",
+      "config_id": 4,
+      "params": {
+        "criterion": "entropy",
+        "max_depth": 18
+      },
+      "params_str": "criterion=entropy, max_depth=18",
+      "cv_macro_f1_mean": 0.8893,
+      "cv_macro_f1_std": 0.01512,
+      "cv_rare5_f1_mean": 0.73182,
+      "cv_weighted_f1_mean": 0.98491,
+      "cv_benign_fpr_mean": 0.00343,
+      "mean_fit_sec": 3.26
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "RF",
+      "config_id": 5,
+      "params": {
+        "criterion": "entropy",
+        "max_depth": 24
+      },
+      "params_str": "criterion=entropy, max_depth=24",
+      "cv_macro_f1_mean": 0.88426,
+      "cv_macro_f1_std": 0.01829,
+      "cv_rare5_f1_mean": 0.70946,
+      "cv_weighted_f1_mean": 0.98582,
+      "cv_benign_fpr_mean": 0.0019,
+      "mean_fit_sec": 3.43
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "RF",
+      "config_id": 6,
+      "params": {
+        "criterion": "entropy",
+        "max_depth": 30
+      },
+      "params_str": "criterion=entropy, max_depth=30",
+      "cv_macro_f1_mean": 0.88653,
+      "cv_macro_f1_std": 0.02915,
+      "cv_rare5_f1_mean": 0.71461,
+      "cv_weighted_f1_mean": 0.98572,
+      "cv_benign_fpr_mean": 0.00175,
+      "mean_fit_sec": 3.57
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "LinearSVM",
+      "config_id": 1,
+      "params": {
+        "C": 0.05
+      },
+      "params_str": "C=0.05",
+      "cv_macro_f1_mean": 0.69033,
+      "cv_macro_f1_std": 0.00326,
+      "cv_rare5_f1_mean": 0.22624,
+      "cv_weighted_f1_mean": 0.93409,
+      "cv_benign_fpr_mean": 0.08093,
+      "mean_fit_sec": 10.25
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "LinearSVM",
+      "config_id": 2,
+      "params": {
+        "C": 0.1
+      },
+      "params_str": "C=0.1",
+      "cv_macro_f1_mean": 0.70089,
+      "cv_macro_f1_std": 0.00521,
+      "cv_rare5_f1_mean": 0.23954,
+      "cv_weighted_f1_mean": 0.9388,
+      "cv_benign_fpr_mean": 0.07487,
+      "mean_fit_sec": 9.54
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "LinearSVM",
+      "config_id": 3,
+      "params": {
+        "C": 0.5
+      },
+      "params_str": "C=0.5",
+      "cv_macro_f1_mean": 0.72466,
+      "cv_macro_f1_std": 0.0035,
+      "cv_rare5_f1_mean": 0.28343,
+      "cv_weighted_f1_mean": 0.94783,
+      "cv_benign_fpr_mean": 0.06166,
+      "mean_fit_sec": 10.82
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "LinearSVM",
+      "config_id": 4,
+      "params": {
+        "C": 1.0
+      },
+      "params_str": "C=1.0",
+      "cv_macro_f1_mean": 0.7263,
+      "cv_macro_f1_std": 0.00391,
+      "cv_rare5_f1_mean": 0.28146,
+      "cv_weighted_f1_mean": 0.94997,
+      "cv_benign_fpr_mean": 0.05879,
+      "mean_fit_sec": 12.85
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "LinearSVM",
+      "config_id": 5,
+      "params": {
+        "C": 2.0
+      },
+      "params_str": "C=2.0",
+      "cv_macro_f1_mean": 0.73245,
+      "cv_macro_f1_std": 0.00399,
+      "cv_rare5_f1_mean": 0.29393,
+      "cv_weighted_f1_mean": 0.95209,
+      "cv_benign_fpr_mean": 0.05551,
+      "mean_fit_sec": 15.03
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "LinearSVM",
+      "config_id": 6,
+      "params": {
+        "C": 5.0
+      },
+      "params_str": "C=5.0",
+      "cv_macro_f1_mean": 0.73822,
+      "cv_macro_f1_std": 0.01017,
+      "cv_rare5_f1_mean": 0.31259,
+      "cv_weighted_f1_mean": 0.95242,
+      "cv_benign_fpr_mean": 0.05456,
+      "mean_fit_sec": 18.61
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "LR",
+      "config_id": 1,
+      "params": {
+        "C": 0.05
+      },
+      "params_str": "C=0.05",
+      "cv_macro_f1_mean": 0.66457,
+      "cv_macro_f1_std": 0.00678,
+      "cv_rare5_f1_mean": 0.31154,
+      "cv_weighted_f1_mean": 0.89175,
+      "cv_benign_fpr_mean": 0.14949,
+      "mean_fit_sec": 2.07
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "LR",
+      "config_id": 2,
+      "params": {
+        "C": 0.1
+      },
+      "params_str": "C=0.1",
+      "cv_macro_f1_mean": 0.67965,
+      "cv_macro_f1_std": 0.01148,
+      "cv_rare5_f1_mean": 0.33188,
+      "cv_weighted_f1_mean": 0.89979,
+      "cv_benign_fpr_mean": 0.13736,
+      "mean_fit_sec": 2.03
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "LR",
+      "config_id": 3,
+      "params": {
+        "C": 0.5
+      },
+      "params_str": "C=0.5",
+      "cv_macro_f1_mean": 0.70474,
+      "cv_macro_f1_std": 0.01514,
+      "cv_rare5_f1_mean": 0.37634,
+      "cv_weighted_f1_mean": 0.91058,
+      "cv_benign_fpr_mean": 0.12037,
+      "mean_fit_sec": 1.69
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "LR",
+      "config_id": 4,
+      "params": {
+        "C": 1.0
+      },
+      "params_str": "C=1.0",
+      "cv_macro_f1_mean": 0.71757,
+      "cv_macro_f1_std": 0.02209,
+      "cv_rare5_f1_mean": 0.39592,
+      "cv_weighted_f1_mean": 0.91402,
+      "cv_benign_fpr_mean": 0.1169,
+      "mean_fit_sec": 1.61
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "LR",
+      "config_id": 5,
+      "params": {
+        "C": 2.0
+      },
+      "params_str": "C=2.0",
+      "cv_macro_f1_mean": 0.71776,
+      "cv_macro_f1_std": 0.00083,
+      "cv_rare5_f1_mean": 0.40553,
+      "cv_weighted_f1_mean": 0.91569,
+      "cv_benign_fpr_mean": 0.11079,
+      "mean_fit_sec": 1.71
+    },
+    {
+      "regime": "Extension_CostSensitive",
+      "model_family": "LR",
+      "config_id": 6,
+      "params": {
+        "C": 5.0
+      },
+      "params_str": "C=5.0",
+      "cv_macro_f1_mean": 0.71267,
+      "cv_macro_f1_std": 0.01552,
+      "cv_rare5_f1_mean": 0.39647,
+      "cv_weighted_f1_mean": 0.91234,
+      "cv_benign_fpr_mean": 0.117,
+      "mean_fit_sec": 1.76
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "DT",
+      "config_id": 1,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 16
+      },
+      "params_str": "criterion=gini, max_depth=16",
+      "cv_macro_f1_mean": 0.87252,
+      "cv_macro_f1_std": 0.01444,
+      "cv_rare5_f1_mean": 0.67547,
+      "cv_weighted_f1_mean": 0.98312,
+      "cv_benign_fpr_mean": 0.00528,
+      "mean_fit_sec": 1.02
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "DT",
+      "config_id": 2,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 22
+      },
+      "params_str": "criterion=gini, max_depth=22",
+      "cv_macro_f1_mean": 0.8843,
+      "cv_macro_f1_std": 0.01877,
+      "cv_rare5_f1_mean": 0.7167,
+      "cv_weighted_f1_mean": 0.98394,
+      "cv_benign_fpr_mean": 0.00505,
+      "mean_fit_sec": 0.91
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "DT",
+      "config_id": 3,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 28
+      },
+      "params_str": "criterion=gini, max_depth=28",
+      "cv_macro_f1_mean": 0.89369,
+      "cv_macro_f1_std": 0.00089,
+      "cv_rare5_f1_mean": 0.74795,
+      "cv_weighted_f1_mean": 0.98408,
+      "cv_benign_fpr_mean": 0.00493,
+      "mean_fit_sec": 1.01
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "DT",
+      "config_id": 4,
+      "params": {
+        "criterion": "entropy",
+        "max_depth": 16
+      },
+      "params_str": "criterion=entropy, max_depth=16",
+      "cv_macro_f1_mean": 0.89029,
+      "cv_macro_f1_std": 0.00955,
+      "cv_rare5_f1_mean": 0.72872,
+      "cv_weighted_f1_mean": 0.98459,
+      "cv_benign_fpr_mean": 0.00373,
+      "mean_fit_sec": 1.18
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "DT",
+      "config_id": 5,
+      "params": {
+        "criterion": "entropy",
+        "max_depth": 22
+      },
+      "params_str": "criterion=entropy, max_depth=22",
+      "cv_macro_f1_mean": 0.89257,
+      "cv_macro_f1_std": 0.01456,
+      "cv_rare5_f1_mean": 0.74218,
+      "cv_weighted_f1_mean": 0.98446,
+      "cv_benign_fpr_mean": 0.00365,
+      "mean_fit_sec": 1.17
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "DT",
+      "config_id": 6,
+      "params": {
+        "criterion": "entropy",
+        "max_depth": 28
+      },
+      "params_str": "criterion=entropy, max_depth=28",
+      "cv_macro_f1_mean": 0.89159,
+      "cv_macro_f1_std": 0.0041,
+      "cv_rare5_f1_mean": 0.73926,
+      "cv_weighted_f1_mean": 0.98447,
+      "cv_benign_fpr_mean": 0.00383,
+      "mean_fit_sec": 1.17
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "RF",
+      "config_id": 1,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 18
+      },
+      "params_str": "criterion=gini, max_depth=18",
+      "cv_macro_f1_mean": 0.89807,
+      "cv_macro_f1_std": 0.03121,
+      "cv_rare5_f1_mean": 0.74532,
+      "cv_weighted_f1_mean": 0.98553,
+      "cv_benign_fpr_mean": 0.00228,
+      "mean_fit_sec": 1.21
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "RF",
+      "config_id": 2,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 24
+      },
+      "params_str": "criterion=gini, max_depth=24",
+      "cv_macro_f1_mean": 0.90063,
+      "cv_macro_f1_std": 0.02885,
+      "cv_rare5_f1_mean": 0.75705,
+      "cv_weighted_f1_mean": 0.98572,
+      "cv_benign_fpr_mean": 0.00213,
+      "mean_fit_sec": 1.42
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "RF",
+      "config_id": 3,
+      "params": {
+        "criterion": "gini",
+        "max_depth": 30
+      },
+      "params_str": "criterion=gini, max_depth=30",
+      "cv_macro_f1_mean": 0.90219,
+      "cv_macro_f1_std": 0.02,
+      "cv_rare5_f1_mean": 0.76368,
+      "cv_weighted_f1_mean": 0.98563,
+      "cv_benign_fpr_mean": 0.00215,
+      "mean_fit_sec": 1.24
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "RF",
+      "config_id": 4,
+      "params": {
+        "criterion": "entropy",
+        "max_depth": 18
+      },
+      "params_str": "criterion=entropy, max_depth=18",
+      "cv_macro_f1_mean": 0.90465,
+      "cv_macro_f1_std": 0.01516,
+      "cv_rare5_f1_mean": 0.76521,
+      "cv_weighted_f1_mean": 0.98595,
+      "cv_benign_fpr_mean": 0.0021,
+      "mean_fit_sec": 2.05
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "RF",
+      "config_id": 5,
+      "params": {
+        "criterion": "entropy",
+        "max_depth": 24
+      },
+      "params_str": "criterion=entropy, max_depth=24",
+      "cv_macro_f1_mean": 0.90346,
+      "cv_macro_f1_std": 0.02334,
+      "cv_rare5_f1_mean": 0.76417,
+      "cv_weighted_f1_mean": 0.98619,
+      "cv_benign_fpr_mean": 0.0019,
+      "mean_fit_sec": 1.99
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "RF",
+      "config_id": 6,
+      "params": {
+        "criterion": "entropy",
+        "max_depth": 30
+      },
+      "params_str": "criterion=entropy, max_depth=30",
+      "cv_macro_f1_mean": 0.90135,
+      "cv_macro_f1_std": 0.03413,
+      "cv_rare5_f1_mean": 0.75867,
+      "cv_weighted_f1_mean": 0.98629,
+      "cv_benign_fpr_mean": 0.00178,
+      "mean_fit_sec": 2.31
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "LinearSVM",
+      "config_id": 1,
+      "params": {
+        "C": 0.05
+      },
+      "params_str": "C=0.05",
+      "cv_macro_f1_mean": 0.7205,
+      "cv_macro_f1_std": 0.00635,
+      "cv_rare5_f1_mean": 0.30705,
+      "cv_weighted_f1_mean": 0.94798,
+      "cv_benign_fpr_mean": 0.02792,
+      "mean_fit_sec": 7.19
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "LinearSVM",
+      "config_id": 2,
+      "params": {
+        "C": 0.1
+      },
+      "params_str": "C=0.1",
+      "cv_macro_f1_mean": 0.73382,
+      "cv_macro_f1_std": 0.00999,
+      "cv_rare5_f1_mean": 0.33057,
+      "cv_weighted_f1_mean": 0.95167,
+      "cv_benign_fpr_mean": 0.02517,
+      "mean_fit_sec": 7.54
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "LinearSVM",
+      "config_id": 3,
+      "params": {
+        "C": 0.5
+      },
+      "params_str": "C=0.5",
+      "cv_macro_f1_mean": 0.75948,
+      "cv_macro_f1_std": 0.01263,
+      "cv_rare5_f1_mean": 0.37933,
+      "cv_weighted_f1_mean": 0.95841,
+      "cv_benign_fpr_mean": 0.02064,
+      "mean_fit_sec": 17.87
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "LinearSVM",
+      "config_id": 4,
+      "params": {
+        "C": 1.0
+      },
+      "params_str": "C=1.0",
+      "cv_macro_f1_mean": 0.77001,
+      "cv_macro_f1_std": 0.01687,
+      "cv_rare5_f1_mean": 0.40026,
+      "cv_weighted_f1_mean": 0.96041,
+      "cv_benign_fpr_mean": 0.01966,
+      "mean_fit_sec": 12.53
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "LinearSVM",
+      "config_id": 5,
+      "params": {
+        "C": 2.0
+      },
+      "params_str": "C=2.0",
+      "cv_macro_f1_mean": 0.77631,
+      "cv_macro_f1_std": 0.01921,
+      "cv_rare5_f1_mean": 0.41477,
+      "cv_weighted_f1_mean": 0.96146,
+      "cv_benign_fpr_mean": 0.01941,
+      "mean_fit_sec": 14.11
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "LinearSVM",
+      "config_id": 6,
+      "params": {
+        "C": 5.0
+      },
+      "params_str": "C=5.0",
+      "cv_macro_f1_mean": 0.77491,
+      "cv_macro_f1_std": 0.02117,
+      "cv_rare5_f1_mean": 0.40799,
+      "cv_weighted_f1_mean": 0.96246,
+      "cv_benign_fpr_mean": 0.01891,
+      "mean_fit_sec": 19.89
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "LR",
+      "config_id": 1,
+      "params": {
+        "C": 0.05
+      },
+      "params_str": "C=0.05",
+      "cv_macro_f1_mean": 0.77609,
+      "cv_macro_f1_std": 0.00618,
+      "cv_rare5_f1_mean": 0.46038,
+      "cv_weighted_f1_mean": 0.9527,
+      "cv_benign_fpr_mean": 0.02451,
+      "mean_fit_sec": 2.05
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "LR",
+      "config_id": 2,
+      "params": {
+        "C": 0.1
+      },
+      "params_str": "C=0.1",
+      "cv_macro_f1_mean": 0.78459,
+      "cv_macro_f1_std": 0.00439,
+      "cv_rare5_f1_mean": 0.4757,
+      "cv_weighted_f1_mean": 0.95512,
+      "cv_benign_fpr_mean": 0.02262,
+      "mean_fit_sec": 1.49
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "LR",
+      "config_id": 3,
+      "params": {
+        "C": 0.5
+      },
+      "params_str": "C=0.5",
+      "cv_macro_f1_mean": 0.80018,
+      "cv_macro_f1_std": 0.01132,
+      "cv_rare5_f1_mean": 0.49629,
+      "cv_weighted_f1_mean": 0.96069,
+      "cv_benign_fpr_mean": 0.01936,
+      "mean_fit_sec": 1.72
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "LR",
+      "config_id": 4,
+      "params": {
+        "C": 1.0
+      },
+      "params_str": "C=1.0",
+      "cv_macro_f1_mean": 0.80016,
+      "cv_macro_f1_std": 0.01029,
+      "cv_rare5_f1_mean": 0.49377,
+      "cv_weighted_f1_mean": 0.96136,
+      "cv_benign_fpr_mean": 0.01836,
+      "mean_fit_sec": 2.88
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "LR",
+      "config_id": 5,
+      "params": {
+        "C": 2.0
+      },
+      "params_str": "C=2.0",
+      "cv_macro_f1_mean": 0.80424,
+      "cv_macro_f1_std": 0.0118,
+      "cv_rare5_f1_mean": 0.5033,
+      "cv_weighted_f1_mean": 0.96256,
+      "cv_benign_fpr_mean": 0.01739,
+      "mean_fit_sec": 1.45
+    },
+    {
+      "regime": "Extension_HybridResampled",
+      "model_family": "LR",
+      "config_id": 6,
+      "params": {
+        "C": 5.0
+      },
+      "params_str": "C=5.0",
+      "cv_macro_f1_mean": 0.80306,
+      "cv_macro_f1_std": 0.01359,
+      "cv_rare5_f1_mean": 0.49765,
+      "cv_weighted_f1_mean": 0.96262,
+      "cv_benign_fpr_mean": 0.01711,
+      "mean_fit_sec": 1.68
+    }
+  ]
+}

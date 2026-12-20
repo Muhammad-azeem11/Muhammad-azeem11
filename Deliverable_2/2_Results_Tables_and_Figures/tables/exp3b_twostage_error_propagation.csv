@@ -1,0 +1,15 @@
+Attack_Class,test_support,stage1_caught,stage1_fn_missed_as_benign,stage1_fn_pct,stage2_exact_correct,stage2_wrong_attack,stage2_wrong_attack_pct,top_stage2_confusions
+Bot,391,387,4,1.02,387,0,0.0,{}
+DDoS,25605,25602,3,0.01,25599,3,0.01,{'DoS Hulk': 3}
+DoS GoldenEye,2059,2059,0,0.0,2054,5,0.24,"{'DoS Hulk': 4, 'DoS Slowhttptest': 1}"
+DoS Hulk,46025,46025,0,0.0,46013,12,0.03,"{'DoS GoldenEye': 9, 'Web Attack - Brute Force': 2, 'DDoS': 1}"
+DoS Slowhttptest,1100,1099,1,0.09,1090,9,0.82,"{'DoS slowloris': 7, 'DoS GoldenEye': 1, 'Web Attack - Brute Force': 1}"
+DoS slowloris,1159,1157,2,0.17,1156,1,0.09,{'Web Attack - Brute Force': 1}
+FTP-Patator,1587,1587,0,0.0,1587,0,0.0,{}
+Heartbleed,2,2,0,0.0,2,0,0.0,{}
+Infiltration,7,6,1,14.29,6,0,0.0,{}
+PortScan,31761,31760,1,0.0,31748,12,0.04,"{'DoS Hulk': 11, 'Web Attack - Brute Force': 1}"
+SSH-Patator,1180,1180,0,0.0,1180,0,0.0,{}
+Web Attack - Brute Force,301,301,0,0.0,178,123,40.86,"{'Web Attack - XSS': 115, 'Web Attack - Sql Injection': 6, 'DoS Hulk': 1}"
+Web Attack - Sql Injection,4,4,0,0.0,1,3,75.0,{'Web Attack - Brute Force': 3}
+Web Attack - XSS,130,130,0,0.0,86,44,33.85,"{'Web Attack - Brute Force': 43, 'DoS Hulk': 1}"
